@@ -3,10 +3,10 @@
 Нативный iOS-клиент Cocktail Advisor. Текущий этап — технический скелет, без реализации пользовательских функций. Реализация iOS-функций начнётся отдельными этапами после веб-MVP.
 
 ## Стек
-Swift 6 (компилятор Swift 6.4), Xcode 27.3, iOS 18+, SwiftUI, Observation, structured concurrency. SPM для будущих зависимостей. REST/OpenAPI и Keycloak — общий контракт, не подключены в скелете.
+Swift 6 (компилятор Swift 6.4), Xcode 27.2, iOS 18+, SwiftUI, Observation, structured concurrency. SPM для будущих зависимостей. REST/OpenAPI и Keycloak — общий контракт, не подключены в скелете.
 
 ## Запуск
-1. Установить Xcode 27.x с iOS Simulator.
+1. Установить Xcode 27.2 с iOS Simulator.
 2. Открыть `CocktailAdvisor.xcodeproj`, выбрать shared scheme `CocktailAdvisor` и iPhone simulator.
 3. Run (⌘R), Test (⌘U). Для устройства потребуется собственная команда подписи; секреты в Git не добавлять.
 

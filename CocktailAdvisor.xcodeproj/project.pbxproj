@@ -14,14 +14,14 @@
 				"LastUpgradeCheck" = 2700;
 				"TargetAttributes" = {
 					"000000000000000000000027" = {
-						"CreatedOnToolsVersion" = "27.3";
+						"CreatedOnToolsVersion" = "27.2";
 					};
 					"00000000000000000000002E" = {
-						"CreatedOnToolsVersion" = "27.3";
+						"CreatedOnToolsVersion" = "27.2";
 						"TestTargetID" = "000000000000000000000027";
 					};
 					"000000000000000000000034" = {
-						"CreatedOnToolsVersion" = "27.3";
+						"CreatedOnToolsVersion" = "27.2";
 						"TestTargetID" = "000000000000000000000027";
 					};
 				};
@@ -295,7 +295,7 @@
 			"fileRef" = "000000000000000000000017";
 		};
 		"000000000000000000000026" = {
-			"isa" = "PBXSourcesBuildPhase";
+			"isa" = "PBXResourcesBuildPhase";
 			"buildActionMask" = 2147483647;
 			"files" = (
 				"000000000000000000000025",
@@ -348,7 +348,7 @@
 			"runOnlyForDeploymentPostprocessing" = 0;
 		};
 		"00000000000000000000002D" = {
-			"isa" = "PBXSourcesBuildPhase";
+			"isa" = "PBXResourcesBuildPhase";
 			"buildActionMask" = 2147483647;
 			"files" = ();
 			"runOnlyForDeploymentPostprocessing" = 0;
@@ -396,7 +396,7 @@
 			"runOnlyForDeploymentPostprocessing" = 0;
 		};
 		"000000000000000000000033" = {
-			"isa" = "PBXSourcesBuildPhase";
+			"isa" = "PBXResourcesBuildPhase";
 			"buildActionMask" = 2147483647;
 			"files" = ();
 			"runOnlyForDeploymentPostprocessing" = 0;

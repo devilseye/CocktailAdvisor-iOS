@@ -2,7 +2,7 @@
 
 The approved project-wide requirements, architecture, agents, roadmap and release gates live in [CocktailAdvisorBackend/docs](https://github.com/devilseye/CocktailAdvisorBackend/tree/develop/docs). This repository adds platform-specific decisions only.
 
-- Swift 6.4 (Swift 6 language mode), Xcode 27.3 baseline; iOS deployment target 18.0. Use a real installed simulator; validate the minimum supported OS before a release, not just the newer CI runtime.
+- Swift 6.4 (Swift 6 language mode), Xcode 27.2 baseline; iOS deployment target 18.0. Use a real installed simulator; validate the minimum supported OS before a release, not just the newer CI runtime.
 - SwiftUI + Observation, NavigationStack when there are actual screens; feature-first presentation with lightweight Domain/Data boundaries and constructor injection. No speculative architecture frameworks.
 - Swift concurrency: UI state on MainActor, async/await and actors for shared concurrent state as needed.
 - REST/OpenAPI: adopt Apple's Swift OpenAPI Generator, runtime and URLSession transport once approved backend OpenAPI exists. Keep server validation authoritative.
