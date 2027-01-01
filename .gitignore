@@ -1,0 +1,19 @@
+# Xcode user-local files
+.DS_Store
+DerivedData/
+.build/
+build/
+*.xcresult
+xcuserdata/
+*.xcuserstate
+*.moved-aside
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.mobileprovision
+*.p12
+*.cer
+.env
+.env.*
+Config/Local.xcconfig
+# Keep shared schemes, project metadata and future Package.resolved tracked.

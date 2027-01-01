@@ -1,0 +1,36 @@
+{
+  "sourceLanguage": "ru",
+  "strings": {
+    "launch.title": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cocktail Advisor"
+          }
+        }
+      }
+    },
+    "launch.ready": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Технический скелет приложения"
+          }
+        }
+      }
+    },
+    "launch.configuration-error": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ошибка конфигурации приложения"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

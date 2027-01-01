@@ -1,0 +1,2 @@
+// Technical shell; deployment settings are defined at the release stage.
+CA_ENVIRONMENT = production
